@@ -1,0 +1,4 @@
+#run the following command to give gazebo to connext with the x server windowing# system of linux.
+xhost+ local:root
+# Then run
+gzsim

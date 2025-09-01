@@ -1,0 +1,21 @@
+Docker successfully configured.
+gzsim/tutorial successfully mounted on /root/tutorial in the docker-compose.yamlby adding 
+- ./tutorial:/root/tutorial in volumes:
+
+In building_robot.sdf, defined 
+1.world
+2.model= plane
+3.model= vehicle
+4.link=chassis
+5.inertial properties
+6.Visual properties
+7.Collision properties
+
+TODO
+Left Wheel
+Right Wheel
+Defining an arbitrary frame
+Caster wheel
+Connecting wheels together 
+Conclusion
+
